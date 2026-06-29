@@ -106,9 +106,9 @@ export default function Navbar() {
       <div className="bg-white shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            {/* Logo — at w-40 the SVG renders 51px tall, fits the 64px row */}
-            <Link href="/" className="flex-shrink-0">
-              <DuraSnowOval />
+            {/* Logo */}
+            <Link href="/" className="flex-shrink-0" aria-label="DuraSnow home">
+              <img src="/logos/durasnow.png" alt="DuraSnow" className="h-11 w-auto" />
             </Link>
 
             {/* Desktop nav */}
