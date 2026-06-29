@@ -68,7 +68,7 @@ export default function ContactPage() {
               {contactInfo.map(({ icon: Icon, label, value, href }) => (
                 <div key={label} className="flex items-start gap-4">
                   <div className="w-10 h-10 bg-brand-tint rounded-lg flex items-center justify-center shrink-0">
-                    <Icon className="w-5 h-5 text-brand-blue" />
+                    <Icon className="w-5 h-5 text-brand-green" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-0.5">
@@ -77,7 +77,7 @@ export default function ContactPage() {
                     {href ? (
                       <a
                         href={href}
-                        className="text-slate-800 font-medium hover:text-brand-blue transition-colors"
+                        className="text-slate-800 font-medium hover:text-brand-green transition-colors"
                       >
                         {value}
                       </a>

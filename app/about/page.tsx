@@ -74,7 +74,7 @@ export default function AboutPage() {
             {values.map(({ icon: Icon, title, desc }) => (
               <div key={title} className="bg-white rounded-xl p-6 border border-slate-200 text-center">
                 <div className="w-12 h-12 bg-brand-tint rounded-xl flex items-center justify-center mx-auto mb-4">
-                  <Icon className="w-6 h-6 text-brand-blue" />
+                  <Icon className="w-6 h-6 text-brand-green" />
                 </div>
                 <h3 className="font-bold text-brand-dark mb-2">{title}</h3>
                 <p className="text-slate-500 text-sm leading-relaxed">{desc}</p>
@@ -96,7 +96,7 @@ export default function AboutPage() {
               "Seasonal plans + storm-by-storm service available",
             ].map((item) => (
               <div key={item} className="flex items-center gap-3 text-slate-700">
-                <CheckCircle className="w-4 h-4 text-brand-blue shrink-0" />
+                <CheckCircle className="w-4 h-4 text-brand-green shrink-0" />
                 <span>{item}</span>
               </div>
             ))}
@@ -110,7 +110,7 @@ export default function AboutPage() {
           <p className="text-white/80 mb-8">Request a free quote today and lock in your winter coverage.</p>
           <Link
             href="/contact"
-            className="inline-block bg-white text-brand-blue-dark font-bold px-8 py-4 rounded-lg hover:bg-brand-tint transition-colors"
+            className="inline-block bg-white text-brand-green-dark font-bold px-8 py-4 rounded-lg hover:bg-brand-tint transition-colors"
           >
             Get a Free Quote
           </Link>

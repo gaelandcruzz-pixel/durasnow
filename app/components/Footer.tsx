@@ -29,34 +29,6 @@ const duraFamily = [
   { label: "Junk Removal", href: "https://www.durajunk.ca" },
 ];
 
-// Dark variant — white text, white inner ring, dark fill
-function DuraSnowOval() {
-  return (
-    <svg viewBox="0 0 280 90" className="w-52 h-auto" aria-label="DuraSnow">
-      <ellipse
-        cx="140" cy="45" rx="133" ry="41"
-        fill="none" stroke="#0ea5e9" strokeWidth="6"
-      />
-      <ellipse
-        cx="140" cy="45" rx="121" ry="29"
-        fill="none" stroke="#ffffff" strokeWidth="3.5"
-      />
-      <ellipse cx="140" cy="45" rx="117" ry="25" fill="#0f172a" />
-      <text
-        x="140" y="54"
-        textAnchor="middle"
-        fontFamily="Inter, Arial, sans-serif"
-        fontWeight="800"
-        fontSize="28"
-        fill="#ffffff"
-        letterSpacing="-0.5"
-      >
-        DuraSnow
-      </text>
-    </svg>
-  );
-}
-
 export default function Footer() {
   return (
     <footer className="bg-brand-dark text-slate-400">
@@ -64,7 +36,7 @@ export default function Footer() {
         {/* Brand */}
         <div>
           <div className="mb-5">
-            <DuraSnowOval />
+            <img src="/logos/durasnow.png" alt="DuraSnow" className="w-44 h-auto" />
           </div>
           <p className="text-sm leading-relaxed mb-4">
             Professional residential snow removal across the GTA. Seasonal plans,
@@ -122,19 +94,19 @@ export default function Footer() {
           </h3>
           <ul className="space-y-3 mb-8">
             <li className="flex items-center gap-2 text-sm">
-              <Phone className="w-4 h-4 text-brand-blue shrink-0" />
+              <Phone className="w-4 h-4 text-brand-green shrink-0" />
               <a href={PHONE_HREF} className="hover:text-white transition-colors">
                 {PHONE}
               </a>
             </li>
             <li className="flex items-center gap-2 text-sm">
-              <Mail className="w-4 h-4 text-brand-blue shrink-0" />
+              <Mail className="w-4 h-4 text-brand-green shrink-0" />
               <a href="mailto:info@durasnow.ca" className="hover:text-white transition-colors">
                 info@durasnow.ca
               </a>
             </li>
             <li className="flex items-start gap-2 text-sm">
-              <MapPin className="w-4 h-4 text-brand-blue shrink-0 mt-0.5" />
+              <MapPin className="w-4 h-4 text-brand-green shrink-0 mt-0.5" />
               <span>Brampton, ON — Serving the GTA</span>
             </li>
           </ul>

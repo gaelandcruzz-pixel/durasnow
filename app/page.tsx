@@ -102,34 +102,6 @@ const testimonials = [
 
 const areas = ["Brampton", "Mississauga", "Vaughan", "Caledon", "Toronto", "North York", "Etobicoke"];
 
-// viewBox 280×90 → at w-64 (256px wide) height = 82px — good for hero
-function DuraSnowOval() {
-  return (
-    <svg viewBox="0 0 280 90" className="w-64 h-auto mx-auto lg:mx-0" aria-hidden>
-      <ellipse
-        cx="140" cy="45" rx="133" ry="41"
-        fill="none" stroke="#0ea5e9" strokeWidth="6"
-      />
-      <ellipse
-        cx="140" cy="45" rx="121" ry="29"
-        fill="none" stroke="#ffffff" strokeWidth="3.5"
-      />
-      <ellipse cx="140" cy="45" rx="117" ry="25" fill="#0f172a" />
-      <text
-        x="140" y="54"
-        textAnchor="middle"
-        fontFamily="Inter, Arial, sans-serif"
-        fontWeight="800"
-        fontSize="28"
-        fill="#ffffff"
-        letterSpacing="-0.5"
-      >
-        DuraSnow
-      </text>
-    </svg>
-  );
-}
-
 export default function HomePage() {
   return (
     <>
@@ -149,10 +121,10 @@ export default function HomePage() {
 
         <div className="relative z-10 max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <DuraSnowOval />
-            <h1 className="text-4xl md:text-5xl font-bold leading-tight mt-8 mb-6">
+            <img src="/logos/durasnow.png" alt="DuraSnow" className="w-56 h-auto mx-auto lg:mx-0 mb-8" />
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
               Snow Removal <br />
-              <span className="text-brand-blue">Done Right.</span>
+              <span className="text-brand-green">Done Right.</span>
             </h1>
             <p className="text-slate-300 text-lg leading-relaxed mb-8">
               Residential driveway clearing, walkway service, and salting — handled by
@@ -162,22 +134,22 @@ export default function HomePage() {
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link
                 href="/contact"
-                className="bg-brand-blue hover:bg-brand-blue-dark text-white font-bold px-8 py-4 rounded-lg text-center transition-colors"
+                className="bg-brand-green hover:bg-brand-green-dark text-white font-bold px-8 py-4 rounded-lg text-center transition-colors"
               >
                 Get a Free Quote
               </Link>
               <a
                 href="tel:+19057826332"
-                className="flex items-center justify-center gap-2 border border-white/30 hover:border-brand-blue text-white px-8 py-4 rounded-lg transition-colors font-semibold"
+                className="flex items-center justify-center gap-2 border border-white/30 hover:border-brand-green text-white px-8 py-4 rounded-lg transition-colors font-semibold"
               >
-                <Phone className="w-5 h-5 text-brand-blue" />
+                <Phone className="w-5 h-5 text-brand-green" />
                 (905) 782-6332
               </a>
             </div>
             <div className="flex flex-wrap gap-4">
               {trustBadges.map(({ icon: Icon, text }) => (
                 <div key={text} className="flex items-center gap-2 text-sm text-slate-300">
-                  <Icon className="w-4 h-4 text-brand-blue" />
+                  <Icon className="w-4 h-4 text-brand-green" />
                   {text}
                 </div>
               ))}
@@ -236,7 +208,7 @@ export default function HomePage() {
             {services.map((s) => (
               <div
                 key={s.title}
-                className="border border-slate-200 rounded-xl p-6 hover:border-brand-blue hover:shadow-md transition-all"
+                className="border border-slate-200 rounded-xl p-6 hover:border-brand-green hover:shadow-md transition-all"
               >
                 <span className="text-3xl mb-4 block">{s.icon}</span>
                 <h3 className="font-bold text-brand-dark mb-2">{s.title}</h3>
@@ -247,7 +219,7 @@ export default function HomePage() {
           <div className="text-center mt-10">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-brand-blue font-semibold hover:text-brand-blue-dark transition-colors"
+              className="inline-flex items-center gap-2 text-brand-green font-semibold hover:text-brand-green-dark transition-colors"
             >
               View all services <ChevronRight className="w-4 h-4" />
             </Link>
@@ -259,7 +231,7 @@ export default function HomePage() {
       <section className="py-20 px-4 bg-brand-dark text-white">
         <div className="max-w-4xl mx-auto text-center">
           <div className="w-14 h-14 mx-auto mb-6 flex items-center justify-center">
-            <svg viewBox="0 0 24 24" className="w-12 h-12 text-brand-blue" fill="none" stroke="currentColor" strokeWidth="2">
+            <svg viewBox="0 0 24 24" className="w-12 h-12 text-brand-green" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
             </svg>
           </div>
@@ -273,13 +245,13 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/pricing"
-              className="bg-brand-blue hover:bg-brand-blue-dark text-white font-bold px-8 py-4 rounded-lg transition-colors"
+              className="bg-brand-green hover:bg-brand-green-dark text-white font-bold px-8 py-4 rounded-lg transition-colors"
             >
               View Seasonal Plans
             </Link>
             <Link
               href="/contact"
-              className="border border-white/30 hover:border-brand-blue text-white px-8 py-4 rounded-lg font-semibold transition-colors"
+              className="border border-white/30 hover:border-brand-green text-white px-8 py-4 rounded-lg font-semibold transition-colors"
             >
               Talk to Us First
             </Link>
@@ -331,7 +303,7 @@ export default function HomePage() {
             {areas.map((a) => (
               <span
                 key={a}
-                className="bg-brand-tint text-brand-blue-dark border border-brand-blue/20 px-4 py-2 rounded-full text-sm font-medium"
+                className="bg-brand-green-tint text-brand-green-dark border border-brand-green/20 px-4 py-2 rounded-full text-sm font-medium"
               >
                 {a}
               </span>
@@ -339,7 +311,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/service-areas"
-            className="inline-flex items-center gap-2 text-brand-blue font-semibold hover:text-brand-blue-dark transition-colors"
+            className="inline-flex items-center gap-2 text-brand-green font-semibold hover:text-brand-green-dark transition-colors"
           >
             See all service areas <ChevronRight className="w-4 h-4" />
           </Link>

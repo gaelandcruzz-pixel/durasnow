@@ -86,14 +86,14 @@ export default function ServicesPage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-4xl mx-auto space-y-10">
           {services.map((s) => (
-            <div key={s.title} className="border border-slate-200 rounded-2xl p-8 hover:border-brand-blue transition-colors">
+            <div key={s.title} className="border border-slate-200 rounded-2xl p-8 hover:border-brand-green transition-colors">
               <span className="text-4xl mb-4 block">{s.icon}</span>
               <h2 className="text-2xl font-bold text-brand-dark mb-3">{s.title}</h2>
               <p className="text-slate-500 leading-relaxed mb-6">{s.desc}</p>
               <ul className="space-y-2">
                 {s.includes.map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-slate-700">
-                    <CheckCircle className="w-4 h-4 text-brand-blue shrink-0" />
+                    <CheckCircle className="w-4 h-4 text-brand-green shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -112,7 +112,7 @@ export default function ServicesPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="bg-white text-brand-blue-dark font-bold px-8 py-4 rounded-lg hover:bg-brand-tint transition-colors"
+              className="bg-white text-brand-green-dark font-bold px-8 py-4 rounded-lg hover:bg-brand-tint transition-colors"
             >
               Get a Free Quote
             </Link>

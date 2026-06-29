@@ -22,7 +22,7 @@ export default function QuoteForm() {
   if (submitted) {
     return (
       <div className="flex flex-col items-center justify-center py-12 text-center">
-        <CheckCircle className="w-14 h-14 text-brand-blue mb-4" />
+        <CheckCircle className="w-14 h-14 text-brand-green mb-4" />
         <h3 className="text-2xl font-bold text-white mb-2">Request Received!</h3>
         <p className="text-slate-300 max-w-sm">
           We&apos;ll be in touch within 24 hours to confirm your quote. For urgent
@@ -33,7 +33,7 @@ export default function QuoteForm() {
   }
 
   const inputClass =
-    "w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-brand-blue transition-colors text-sm";
+    "w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-brand-green transition-colors text-sm";
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
@@ -129,7 +129,7 @@ export default function QuoteForm() {
 
       <button
         type="submit"
-        className="w-full bg-brand-blue hover:bg-brand-blue-dark text-white font-bold py-4 rounded-lg flex items-center justify-center gap-2 transition-colors text-base"
+        className="w-full bg-brand-green hover:bg-brand-green-dark text-white font-bold py-4 rounded-lg flex items-center justify-center gap-2 transition-colors text-base"
       >
         <Send className="w-5 h-5" />
         Request My Free Quote

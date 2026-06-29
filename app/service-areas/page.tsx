@@ -51,10 +51,10 @@ export default function ServiceAreasPage() {
             {areas.map((area) => (
               <div
                 key={area.name}
-                className="border border-slate-200 rounded-xl p-6 hover:border-brand-blue hover:shadow-md transition-all"
+                className="border border-slate-200 rounded-xl p-6 hover:border-brand-green hover:shadow-md transition-all"
               >
                 <div className="flex items-center gap-2 mb-3">
-                  <MapPin className="w-5 h-5 text-brand-blue" />
+                  <MapPin className="w-5 h-5 text-brand-green" />
                   <h2 className="text-xl font-bold text-brand-dark">{area.name}</h2>
                 </div>
                 <p className="text-slate-500 text-sm leading-relaxed">{area.desc}</p>
@@ -73,13 +73,13 @@ export default function ServiceAreasPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="bg-brand-blue hover:bg-brand-blue-dark text-white font-bold px-8 py-3 rounded-lg transition-colors"
+                className="bg-brand-green hover:bg-brand-green-dark text-white font-bold px-8 py-3 rounded-lg transition-colors"
               >
                 Request a Quote
               </Link>
               <a
                 href="tel:+19057826332"
-                className="flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-blue text-slate-700 font-semibold px-8 py-3 rounded-lg transition-colors"
+                className="flex items-center justify-center gap-2 border border-slate-300 hover:border-brand-green text-slate-700 font-semibold px-8 py-3 rounded-lg transition-colors"
               >
                 <Phone className="w-4 h-4" />
                 (905) 782-6332

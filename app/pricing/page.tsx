@@ -96,12 +96,12 @@ export default function PricingPage() {
                 key={plan.name}
                 className={`rounded-2xl p-8 border-2 relative ${
                   plan.highlighted
-                    ? "border-brand-blue bg-brand-tint"
+                    ? "border-brand-green bg-brand-green-tint"
                     : "border-slate-200 bg-white"
                 }`}
               >
                 {plan.tag && (
-                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-blue text-white text-xs font-bold px-4 py-1 rounded-full">
+                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-green text-white text-xs font-bold px-4 py-1 rounded-full">
                     {plan.tag}
                   </span>
                 )}
@@ -114,7 +114,7 @@ export default function PricingPage() {
                 <ul className="space-y-3 mb-8">
                   {plan.features.map((f) => (
                     <li key={f} className="flex items-center gap-2 text-sm text-slate-700">
-                      <CheckCircle className="w-4 h-4 text-brand-blue shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-brand-green shrink-0" />
                       {f}
                     </li>
                   ))}
@@ -123,7 +123,7 @@ export default function PricingPage() {
                   href="/contact"
                   className={`block text-center font-bold py-3 rounded-lg transition-colors ${
                     plan.highlighted
-                      ? "bg-brand-blue hover:bg-brand-blue-dark text-white"
+                      ? "bg-brand-green hover:bg-brand-green-dark text-white"
                       : "bg-brand-dark hover:bg-slate-800 text-white"
                   }`}
                 >
@@ -151,7 +151,7 @@ export default function PricingPage() {
             <ul className="space-y-4">
               {stormService.map((item) => (
                 <li key={item} className="flex items-center gap-3 text-slate-700">
-                  <CheckCircle className="w-5 h-5 text-brand-blue shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-brand-green shrink-0" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -178,7 +178,7 @@ export default function PricingPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="bg-white text-brand-blue-dark font-bold px-8 py-4 rounded-lg hover:bg-brand-tint transition-colors"
+              className="bg-white text-brand-green-dark font-bold px-8 py-4 rounded-lg hover:bg-brand-tint transition-colors"
             >
               Get a Free Quote
             </Link>

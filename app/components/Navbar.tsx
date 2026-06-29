@@ -22,45 +22,6 @@ const navLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
-// viewBox 280×90 → at w-40 (160px wide) height = 160*(90/280) = 51px → fits 64px navbar
-function DuraSnowOval({ dark = false }: { dark?: boolean }) {
-  return (
-    <svg viewBox="0 0 280 90" className="w-40 h-auto" aria-label="DuraSnow">
-      {/* Outer ring — brand blue */}
-      <ellipse
-        cx="140" cy="45" rx="133" ry="41"
-        fill="none" stroke="#0ea5e9" strokeWidth="6"
-      />
-      {/* Inner ring — contrasts with background */}
-      <ellipse
-        cx="140" cy="45" rx="121" ry="29"
-        fill="none"
-        stroke={dark ? "#ffffff" : "#0f172a"}
-        strokeWidth="3.5"
-      />
-      {/* Fill */}
-      <ellipse
-        cx="140" cy="45" rx="117" ry="25"
-        fill={dark ? "#0f172a" : "#ffffff"}
-      />
-      {/* Text */}
-      <text
-        x="140" y="54"
-        textAnchor="middle"
-        fontFamily="Inter, Arial, sans-serif"
-        fontWeight="800"
-        fontSize="28"
-        fill={dark ? "#ffffff" : "#0f172a"}
-        letterSpacing="-0.5"
-      >
-        DuraSnow
-      </text>
-    </svg>
-  );
-}
-
-export { DuraSnowOval };
-
 export default function Navbar() {
   const [open, setOpen] = useState(false);
 
@@ -71,7 +32,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-2 py-1.5">
             <div className="flex items-center gap-2 overflow-x-auto scrollbar-none">
-              <span className="text-brand-blue text-xs font-bold uppercase tracking-wider flex-shrink-0">
+              <span className="text-brand-green text-xs font-bold uppercase tracking-wider flex-shrink-0">
                 Part of the Dura Group Family
               </span>
               <span className="text-white/20 text-xs flex-shrink-0">|</span>
@@ -87,7 +48,7 @@ export default function Navbar() {
                 </a>
               ))}
               <span className="text-white/20 text-xs flex-shrink-0">|</span>
-              <span className="text-brand-blue text-xs font-semibold flex-shrink-0">
+              <span className="text-brand-green text-xs font-semibold flex-shrink-0">
                 Snow Removal
               </span>
             </div>
