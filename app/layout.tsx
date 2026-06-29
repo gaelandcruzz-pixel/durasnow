@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "DuraSnow | Residential Snow Removal Brampton & GTA",
     description:
       "Reliable snow removal for GTA homeowners. Seasonal plans, salting, and walkway clearing. Part of the Dura Group family.",
-    url: "https://www.durapestsnowremoval.ca",
+    url: "https://www.durasnow.ca",
     siteName: "DuraSnow",
     locale: "en_CA",
     type: "website",
@@ -32,7 +32,7 @@ const schema = {
   name: "DuraSnow",
   description:
     "Professional residential snow removal serving Brampton and the Greater Toronto Area. Seasonal plans, storm-by-storm service, salting, and walkway clearing.",
-  url: "https://www.durapestsnowremoval.ca",
+  url: "https://www.durasnow.ca",
   telephone: "(905) 782-6332",
   email: "info@durasnow.ca",
   address: {

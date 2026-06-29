@@ -9,8 +9,8 @@ const PHONE_HREF = "tel:+19057826332";
 
 const sisterBrands = [
   { label: "Pest Control & Wildlife Removal", href: "https://www.durapest.ca" },
-  { label: "Powerwashing", href: "https://www.durapestpowerwashing.ca" },
-  { label: "Junk Removal", href: "https://www.durapestjunkremoval.ca" },
+  { label: "Powerwashing", href: "https://www.durawash.ca" },
+  { label: "Junk Removal", href: "https://www.durajunk.ca" },
 ];
 
 const navLinks = [

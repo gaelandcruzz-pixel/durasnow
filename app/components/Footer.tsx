@@ -25,8 +25,8 @@ const areas = [
 
 const duraFamily = [
   { label: "Pest Control & Wildlife Removal", href: "https://www.durapest.ca" },
-  { label: "Powerwashing", href: "https://www.durapestpowerwashing.ca" },
-  { label: "Junk Removal", href: "https://www.durapestjunkremoval.ca" },
+  { label: "Powerwashing", href: "https://www.durawash.ca" },
+  { label: "Junk Removal", href: "https://www.durajunk.ca" },
 ];
 
 // Dark variant — white text, white inner ring, dark fill
